@@ -1,7 +1,7 @@
 # Stage 3 Reference & MVP Structure (CRUD, Testing & GitHub)
 
 **Course:** Software Engineering (901341) — Al al-Bayt University  
-**College & Department:** Prince Al Hussein bin Abdullah II College for IT — Computer Science Department  
+**College & Department:** Prince Al Hussein bin Abdullah College for IT — Computer Science Department  
 **Instructor Account:** `dromali123-lang` (`https://github.com/dromali123-lang`)  
 **Stage:** Stage 3 — Software Implementation and Testing (Week 3 | Weight: 7%)
 
